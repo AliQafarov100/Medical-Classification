@@ -36,4 +36,4 @@ As mentioned before in this project we use 3 different models, **MLP(Multi-Layer
 |-------|----------------|----------|--------|
 | **Random Forest** | RoBERTa embeddings | **71%** | Best performing model |
 | **MLP (Neural Network)** | RoBERTa embeddings | **69%** | Strong nonlinear classifier |
-| **Linear SVM** | RoBERTa embeddings | ~20% | Underfits, cannot model complexity |
+| **Linear SVM** | TF-IDF vectorizer | ~20% | Underfits, cannot model complexity |
