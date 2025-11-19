@@ -1,8 +1,39 @@
-# 🏥 Medical Transcription Classification  
-A multi-class text classification project for predicting **medical specialty** from clinical transcriptions.  
-This project evaluates multiple ML and DL approaches, including **Random Forest**, **MLP with RoBERTa embeddings**, **SVM**, and a **custom BERT implementation from scratch**.
+# Medical Transcription Classification  
+A multi-class text classification project for predicting **medical speciality** from clinical transcriptions.
+This projects evaluate different ML, DL approaches like, **MLP**, **Random Forest**, **SVM**
 
 ---
 
-## 📌 Problem Description
+##  Problem Description
+The dataset contains medical transcriptions labeled with 22 different medical speciality classes such as:
+ - Cardiovascular / Pulmonary'
+ - Neurology
+ - Urology
+ - General Medicine
+ - Surgery
+ - SOAP / Chart / Progress Notes
+ - Radiology
+ - Psychiatry / Psychology
+ - Pediatrics - Neonatal
+ - Pain Management
+ - Orthopedic
+ - Ophthalmology
+ - Office Notes
+ - Obstetrics / Gynecology
+ - Neurosurgery
+ - Nephrology
+ - Hematology - Oncology
+ - Gastroenterology
+ - ENT - Otolaryngology
+ - Emergency Room Reports
+ - Discharge Summary
+ - Consult - History and Phy.
 
+## Results
+As mentioned before in this project we use 3 different models, **MLP(Multi-Layer Perceptron)**, **Random Forest**, **SVM** algorithms. For **MLP** and **Random Forest** model we used pretrained RoBERTa embeddings,while for **SVM** TF-IDF vectorizer without any embeedings. Bellow, results of the models which we observed during the experiment
+
+| Model | Input Features | Accuracy | Notes |
+|-------|----------------|----------|--------|
+| **Random Forest** | RoBERTa embeddings | **71%** | Best performing model |
+| **MLP (Neural Network)** | RoBERTa embeddings | **69%** | Strong nonlinear classifier |
+| **Linear SVM** | RoBERTa embeddings | ~20% | Underfits, cannot model complexity |
