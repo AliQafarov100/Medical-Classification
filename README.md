@@ -30,7 +30,7 @@ The dataset contains medical transcriptions labeled with 22 different medical sp
  - Consult - History and Phy.
 
 ## Results
-As mentioned before in this project we use 3 different models, **MLP(Multi-Layer Perceptron)**, **Random Forest**, **SVM** algorithms. For **MLP** and **Random Forest** model we used pretrained RoBERTa embeddings,while for **SVM** TF-IDF vectorizer without any embeedings. Bellow, results of the models which we observed during the experiment
+As mentioned before in this project we use 3 different models, **MLP(Multi-Layer Perceptron)**, **Random Forest**, **SVM** algorithms. For **MLP** and **Random Forest** models we used pretrained RoBERTa embeddings,while for **SVM** TF-IDF vectorizer without any embeedings. Bellow, results of the models which we observed during the experiment
 
 | Model | Input Features | Accuracy | Notes |
 |-------|----------------|----------|--------|
