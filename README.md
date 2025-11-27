@@ -34,15 +34,15 @@ The goal is to predict one of this labels based on *transcription* feature. But 
 
   This project uses the following Python packages:
 
-    **torch** – for building neural networks, model training, and tensor operations
+   **torch** – for building neural networks, model training, and tensor operations
   
-    **scikit-learn (sklearn)** – for traditional ML models, evaluation metrics, and preprocessing
+   **scikit-learn (sklearn)** – for traditional ML models, evaluation metrics, and preprocessing
   
-    **numpy** – for numerical computations and array manipulation
+   **numpy** – for numerical computations and array manipulation
     
-    **pandas** – for data loading, cleaning, and analysis
+   **pandas** – for data loading, cleaning, and analysis
     
-    **matplotlib & seaborn** – for data visualization and exploratory analysis
+   **matplotlib & seaborn** – for data visualization and exploratory analysis
 
 ## Results
 As mentioned before in this project we use 3 different models, **MLP(Multi-Layer Perceptron)**, **Random Forest**, **SVM** algorithms. For **MLP** and **Random Forest** models we used pretrained RoBERTa embeddings, while for **SVM** TF-IDF vectorizer without any embeedings. Bellow, results of the models which we observed during the experiment
