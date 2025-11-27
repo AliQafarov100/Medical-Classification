@@ -28,6 +28,7 @@ The dataset contains medical transcriptions labeled with 22 different medical sp
  - Emergency Room Reports
  - Discharge Summary
  - Consult - History and Phy.
+
 The goal is to predict one of this labels based on *transcription* feature. But another problem is deal with imbalanced data and preventing models to become biased.
 
 ## Packages Used
